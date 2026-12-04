@@ -1,16 +1,17 @@
 # Hi, I'm Nicolai 👋
 
-I build products where the people who know a domain and the people who build the software work on the same thing. Right now that means AI agents: how teams decide what "good" looks like, and how they test for it.
+I build digital products. Right now I work on how teams test AI agents and decide what a good result looks like.
 
 Co-founder and CEO of [Rhesis AI](https://rhesis.ai), based in Potsdam, Germany.
 
 ## What I'm working on
 
-**[Rhesis](https://github.com/rhesis-ai/rhesis)** (MIT) is a shared workspace where domain experts define what good agent behavior looks like, and engineers turn it into tests they can run and reuse.
+**[Rhesis](https://github.com/rhesis-ai/rhesis)** is the open-source collaboration layer for teams building AI agents. Connect the agent you are building, share a link with your team, and get structured feedback from the people who know the right answers.
 
-- Domain experts annotate in the UI, engineers work through the SDK and MCP, both against the same record
-- One expert judgment expands into a set of test cases, and stays attached to them across releases
-- Works alongside DeepEval, RAGAS, Garak, PyRIT and 60+ metrics
+- Every review stays attached to the test case and agent version that produced it
+- Reviewers work in the browser, builders through the SDK and MCP, on the same data
+- Recurring feedback turns into tests and metrics that run on every change
+- Recently shipped: the Architect, a chat agent that turns a PRD into requirements, metrics and test sets, runs them and charts the results, plus scheduled test runs
 
 ## What I think and talk about
 
